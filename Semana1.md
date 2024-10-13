@@ -5,10 +5,10 @@
 
 Nuestro proyecto utiliza la siguiente estructura de repositorios:
 
-1. Un repositorio por microservicio
-2. Un repositorio para el despliegue de infraestructura en AWS (Infrastructure as Code)
-3. Un repositorio para el frontend web
-4. Un repositorio para el frontend móvil
+1. Un repositorio por microservicio. Repositorios disponibles este enlace: https://github.com/orgs/SoloAWS/repositories
+2. Un repositorio para el despliegue de infraestructura en AWS (Infrastructure as Code). Disponible en: https://github.com/SoloAWS/cloud-infrastructure
+3. Un repositorio para el frontend web. 
+4. Un repositorio para el frontend móvil. Disponible en: https://github.com/SoloAWS/frontend-angular-app
 
 ## Flujo de trabajo: GitFlow
 
@@ -19,6 +19,12 @@ Utilizamos GitFlow como nuestro flujo de trabajo principal. Este enfoque incluye
 3. `feature/*`: Ramas para desarrollar nuevas características.
 4. `release/*`: Ramas para preparar nuevas versiones para producción.
 5. `hotfix/*`: Ramas para correcciones urgentes en producción.
+
+Ejemplo repositorio de user-service
+
+![image](https://github.com/user-attachments/assets/2a8b2477-a2e8-49dc-8adc-b1dc6b68be08)
+
+
 
 El flujo de trabajo se caracteriza por:
 
