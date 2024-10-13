@@ -51,3 +51,15 @@ Para mantener una gestión de versiones coherente:
 
 1. Los cambios fusionados en `develop` desencadenan pruebas automatizadas.
 2. Tras la fusión en `main`, se realiza el despliegue automático a producción.
+
+Para cada microservicio se crearon dos acciones (GitHub Actions) que se ejecutan directamente en el repositorio.
+
+![image](https://github.com/user-attachments/assets/581a91cf-9c52-42aa-9b1c-e986649413e8)
+
+Una de las acciones esta encargada de hacer el despliegue en AWS. Ver ejemplo: https://github.com/SoloAWS/user-service/actions/workflows/deploy.yml
+
+La otra acción está encargada de revisar el porcentaje de cobertura de pruebas. El resultado es publicado en Coveralls (requiere registro con cuenta GitHub) y ese resultado será el utilizado para uno de los entregables del cierre de sprint.
+Ejemplo:
+
+![image](https://github.com/user-attachments/assets/8c831ff3-5807-4275-b8c1-0228502862e1)
+
