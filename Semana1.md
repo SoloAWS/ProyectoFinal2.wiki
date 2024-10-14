@@ -6,3 +6,6 @@
 
 ### Proyecto Jira
 [Proyecto en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
+
+### Video
+https://uniandes.voicethread.com/myvoice/thread/29236307
