@@ -9,6 +9,7 @@
 > - [Ejecución de pruebas](Ejecucion_de_pruebas)
 > - [Coverage Sprint 1](Coverage-Sprint-1)
 > - [Retrospectiva](Retrospectiva)
+> - [Evidencias de avance semana2](Evidencias_de_avance_semana2)
 ***
 - [Semana 03](Semana3)
 ***
