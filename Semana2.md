@@ -15,8 +15,10 @@
 ### Evidencia progreso semanal
 [Evidencia Semana 1](https://github.com/SoloAWS/ProyectoFinal2/wiki/Evidencias_de_avance_semanal)
 
+### Coverage
+[Coverage](https://github.com/SoloAWS/ProyectoFinal2/wiki/Coverage-Sprint-1)
+
 ### Proyecto Jira
 [Proyecto en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
 
 ### Video
-https://uniandes.voicethread.com/myvoice/thread/29236307
