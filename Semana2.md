@@ -13,7 +13,7 @@
 [Descripción de flujo de trabajo](https://github.com/SoloAWS/ProyectoFinal2/wiki/Flujo_de_trabajo)
 
 ### Evidencia progreso semanal
-[Evidencia Semana 1](https://github.com/SoloAWS/ProyectoFinal2/wiki/Evidencias_de_avance_semanal)
+[Evidencia Semana 2](https://github.com/SoloAWS/ProyectoFinal2/wiki/Evidencias_de_avance_semana2)
 
 ### Coverage
 [Coverage](https://github.com/SoloAWS/ProyectoFinal2/wiki/Coverage-Sprint-1)
