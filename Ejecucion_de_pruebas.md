@@ -1,0 +1,8 @@
+# Ejecución de pruebas
+
+En el plan de pruebas definimos que durante el primer sprint nos enfocaríamos en el desarrollo de pruebas unitarias con un 70% de cobertura, como se puede observar en la siguiente imagen:
+
+![image](https://github.com/user-attachments/assets/5dbaeac1-0f7a-487d-93cb-fb0af354ceab)
+
+En el siguiente link se presenta el reporte en el que se puede observar que se siguió la estrategia:
+
