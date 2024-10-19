@@ -18,7 +18,7 @@
 ### Coverage
 [Coverage](https://github.com/SoloAWS/ProyectoFinal2/wiki/Coverage-Sprint-1)
 
-### Proyecto Jira
+### Proyecto Jira (Tablero del proyecto)
 [Proyecto en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
 
 ### Video
