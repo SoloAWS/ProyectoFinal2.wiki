@@ -6,6 +6,7 @@
 > - [Evidencias de avance semanal](Evidencias_de_avance_semanal)
 ***
 - [Semana 02](Semana2)
+> - [Ejecución de pruebas](Ejecucion_de_pruebas)
 ***
 - [Semana 03](Semana3)
 ***
