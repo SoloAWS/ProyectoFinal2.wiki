@@ -4,6 +4,7 @@
 - [Microservicio de gestión de usuarios](https://github.com/SoloAWS/user-management-service/graphs/contributors)
 - [Microservicio de receptor de comandos de incidentes](https://github.com/SoloAWS/incident-command-receptor-service/graphs/contributors)
 - [Microservicio de comandos de incidentes](https://github.com/SoloAWS/incident-command-service/graphs/contributors)
+- [Microservicio de consulta de incidentes](https://github.com/SoloAWS/incident-query-service/graphs/contributors)
 
 - [Front end - Web](https://github.com/SoloAWS/frontend-angular-app/graphs/contributors)
 - [Front end - Móvil](https://github.com/SoloAWS/frontend-android-app/graphs/contributors)
