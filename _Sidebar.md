@@ -8,6 +8,7 @@
 - [Semana 02](Semana2)
 > - [Ejecución de pruebas](Ejecucion_de_pruebas)
 > - [Coverage Sprint 1](Coverage-Sprint-1)
+> - [Retrospectiva](Retrospectiva)
 ***
 - [Semana 03](Semana3)
 ***
