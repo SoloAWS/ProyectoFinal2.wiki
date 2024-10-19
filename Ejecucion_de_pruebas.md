@@ -4,5 +4,5 @@ En el plan de pruebas definimos que durante el primer sprint nos enfocaríamos e
 
 ![image](https://github.com/user-attachments/assets/5dbaeac1-0f7a-487d-93cb-fb0af354ceab)
 
-En el siguiente link se presenta el reporte en el que se puede observar que se siguió la estrategia:
+En el siguiente link se presenta el reporte del Coverage en el que se puede observar que se siguió la estrategia: [Coverage](https://github.com/SoloAWS/ProyectoFinal2/wiki/Coverage-Sprint-1)
 
