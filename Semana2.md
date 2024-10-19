@@ -1,0 +1,21 @@
+## Commits por repositorio
+- [Microservicio de usuarios](https://github.com/SoloAWS/user-service/graphs/contributors)
+- [Microservicio de gestión de incidentes](https://github.com/SoloAWS/incident-management-service/graphs/contributors)
+- [Microservicio de gestión de usuarios](https://github.com/SoloAWS/user-management-service/graphs/contributors)
+- [Microservicio de receptor de comandos de incidentes](https://github.com/SoloAWS/incident-command-receptor-service/graphs/contributors)
+- [Microservicio de comandos de incidentes](https://github.com/SoloAWS/incident-command-service/graphs/contributors)
+
+- [Front end - Web](https://github.com/SoloAWS/frontend-angular-app/graphs/contributors)
+- [Front end - Móvil](https://github.com/SoloAWS/frontend-android-app/graphs/contributors)
+
+### Flujo de trabajo
+[Descripción de flujo de trabajo](https://github.com/SoloAWS/ProyectoFinal2/wiki/Flujo_de_trabajo)
+
+### Evidencia progreso semanal
+[Evidencia Semanal](https://github.com/SoloAWS/ProyectoFinal2/wiki/Evidencias_de_avance_semanal)
+
+### Proyecto Jira
+[Proyecto en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
+
+### Video
+https://uniandes.voicethread.com/myvoice/thread/29236307
