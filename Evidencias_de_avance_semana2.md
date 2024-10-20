@@ -1,4 +1,5 @@
 ## Burndown
+![image](https://github.com/user-attachments/assets/28b8fdbf-6343-4f7a-b4c6-98b7f4c8e40d)
 
 
 ## Velocidad
