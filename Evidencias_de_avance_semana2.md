@@ -5,6 +5,7 @@
 ## Velocidad
 ![image](https://github.com/user-attachments/assets/8f54282e-5065-4777-98ff-88c40277e264)
 
+![image](https://github.com/user-attachments/assets/eca357ef-260d-4fcc-8c14-7f7e7c930526)
 
 ## Valor de negocio
 ![image](https://github.com/user-attachments/assets/bdbe2260-232d-4eda-8e04-97b89302d324)
