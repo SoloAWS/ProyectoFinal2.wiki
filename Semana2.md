@@ -12,6 +12,11 @@
 ### Flujo de trabajo
 [Descripción de flujo de trabajo](https://github.com/SoloAWS/ProyectoFinal2/wiki/Flujo_de_trabajo)
 
+### Ejecución de pruebas
+[Ejecución de pruebas](Ejecucion_de_pruebas)
+
+
+
 ### Evidencia progreso semanal
 [Evidencia Semana 2](https://github.com/SoloAWS/ProyectoFinal2/wiki/Evidencias_de_avance_semana2)
 
