@@ -7,8 +7,8 @@ Nuestro proyecto utiliza la siguiente estructura de repositorios:
 
 1. Un repositorio por microservicio. Repositorios disponibles este enlace: https://github.com/orgs/SoloAWS/repositories
 2. Un repositorio para el despliegue de infraestructura en AWS (Infrastructure as Code). Disponible en: https://github.com/SoloAWS/cloud-infrastructure
-3. Un repositorio para el frontend web. 
-4. Un repositorio para el frontend móvil. Disponible en: https://github.com/SoloAWS/frontend-angular-app
+3. Un repositorio para el frontend web. https://github.com/SoloAWS/frontend-angular-app
+4. Un repositorio para el frontend móvil. Disponible en: https://github.com/SoloAWS/frontend-android-app 
 
 ## Flujo de trabajo: GitFlow
 
