@@ -16,6 +16,7 @@
 ### Ejecución de pruebas
 [Ejecución de pruebas](Ejecucion_de_pruebas)
 
+# Cierre Sprint
 ### Evidencia progreso semanal
 [Evidencia Semana 2](https://github.com/SoloAWS/ProyectoFinal2/wiki/Evidencias_de_avance_semana2)
 
@@ -25,7 +26,7 @@
 ### Retrospectiva
 [Retrospectiva](Retrospectiva)
 
-### Proyecto Jira (Tablero del proyecto)
+## Proyecto Jira (Tablero del proyecto)
 [Proyecto en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
 
 El detalle de las historias de usuario se encuentra en Jira para cada Historia de Usuario
