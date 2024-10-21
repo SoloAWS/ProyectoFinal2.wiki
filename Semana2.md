@@ -1,4 +1,5 @@
-## Commits por repositorio
+# DevOps
+### Commits por repositorio
 - [Microservicio de usuarios](https://github.com/SoloAWS/user-service/graphs/contributors)
 - [Microservicio de gestión de incidentes](https://github.com/SoloAWS/incident-management-service/graphs/contributors)
 - [Microservicio de gestión de usuarios](https://github.com/SoloAWS/user-management-service/graphs/contributors)
@@ -15,16 +16,18 @@
 ### Ejecución de pruebas
 [Ejecución de pruebas](Ejecucion_de_pruebas)
 
-### Retrospectiva
-[Retrospectiva](Retrospectiva)
-
 ### Evidencia progreso semanal
 [Evidencia Semana 2](https://github.com/SoloAWS/ProyectoFinal2/wiki/Evidencias_de_avance_semana2)
 
 ### Coverage
 [Coverage](https://github.com/SoloAWS/ProyectoFinal2/wiki/Coverage-Sprint-1)
 
+### Retrospectiva
+[Retrospectiva](Retrospectiva)
+
 ### Proyecto Jira (Tablero del proyecto)
 [Proyecto en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
+El detalle de las historias de usuario se encuentra en Jira para cada Historia de Usuario
+
 
 ### Video
