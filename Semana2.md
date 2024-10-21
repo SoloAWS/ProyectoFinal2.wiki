@@ -15,7 +15,8 @@
 ### Ejecución de pruebas
 [Ejecución de pruebas](Ejecucion_de_pruebas)
 
-
+### Retrospectiva
+[Retrospectiva](Retrospectiva)
 
 ### Evidencia progreso semanal
 [Evidencia Semana 2](https://github.com/SoloAWS/ProyectoFinal2/wiki/Evidencias_de_avance_semana2)
