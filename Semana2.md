@@ -14,7 +14,7 @@
 [Descripción de flujo de trabajo](https://github.com/SoloAWS/ProyectoFinal2/wiki/Flujo_de_trabajo)
 
 ### Ejecución de pruebas
-[Ejecución de pruebas](Ejecucion_de_pruebas)
+[Ejecución de pruebas](https://github.com/SoloAWS/ProyectoFinal2/wiki/Ejecucion_de_pruebas)
 
 # Cierre Sprint
 ### Evidencia progreso semanal
@@ -24,9 +24,9 @@
 [Coverage](https://github.com/SoloAWS/ProyectoFinal2/wiki/Coverage-Sprint-1)
 
 ### Retrospectiva
-[Retrospectiva](Retrospectiva)
+[Retrospectiva](https://github.com/SoloAWS/ProyectoFinal2/wiki/Retrospectiva)
 
-## Proyecto Jira (Tablero del proyecto)
+## Proyecto Jira y Tablero del proyecto
 [Proyecto en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
 
 El detalle de las historias de usuario se encuentra en Jira para cada Historia de Usuario
