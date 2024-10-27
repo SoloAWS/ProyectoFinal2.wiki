@@ -5,5 +5,5 @@
 ![image](https://github.com/user-attachments/assets/925adbd0-72bb-43df-88bc-7e1c0e1eca67)
 
 ## Valor de negocio
-![image](https://github.com/user-attachments/assets/04ebe473-382f-4bb2-ad63-40a259574d30)
+![image](https://github.com/user-attachments/assets/e442de53-f062-4bb0-a9d1-30a2232e782c)
 
