@@ -1,4 +1,7 @@
 ## Burn down
+
+![image](https://github.com/user-attachments/assets/9c9c2878-f8b2-4e0e-b04e-bbf734981749)
+
 [Link Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/reports/burndown-chart)
 
 ## Velocidad
