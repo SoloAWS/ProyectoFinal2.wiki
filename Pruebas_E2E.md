@@ -1,5 +1,7 @@
 # Pruebas E2E
 
+Los resultados de las pruebas de playwright se pueden revisar en los archivos comprimidos disponibles en el repositorio de la página web: https://github.com/SoloAWS/frontend-angular-app/tree/main/test-results
+
 | Nombre del Test | Funcionalidad | Descripción | Resultado Esperado | Resultado |
 |----------------|----------------|-------------|-------------------|------------|
 | `should create a new incident` | - Iniciar Sesión<br>- Registrar incidente<br>- Consultar Incidente | 1. Login como manager<br>2. Navegar a crear incidente<br>3. Ingresar datos válidos de usuario<br>4. Seleccionar Company<br>5. Llenar detalles del incidente y prioridad<br>6. Enviar el formulario<br>7. Se refresca la página y se valida que el incidente exista en el historial de incidentes con la descripción creada<br>8. Navegar a Consultar Incidente<br>9. El incidente debe existir en el listado con la misma descripción<br>10. Hacer click en el incidente para ir al detalle del incidente, validar que la descripción y prioridad sea igual al incidente creado | - Login exitoso<br>- Redirección a página principal<br>- Carga de empresas exitosa<br>- Creación de incidente exitosa<br>- Mensaje de "Request Successful"<br>- Incidente visible en historial<br>- Incidente visible en listado de consulta de incidentes<br>- Detalle del incidente con información correcta | OK |
