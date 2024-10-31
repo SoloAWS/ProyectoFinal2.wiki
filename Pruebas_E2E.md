@@ -13,4 +13,6 @@
 ![image](https://github.com/user-attachments/assets/6b0ec8f6-6d74-413f-8647-5df8c007e417)
 ### Test `should show no companies available for invalid user`
 ![image (1)](https://github.com/user-attachments/assets/9e987072-dd69-4111-9a9d-23f6acbde90d)
-
+### Test `successful company signup and plan subscription`
+### Test `invalid signup data`
+### Test `invalid payment data`
