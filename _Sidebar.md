@@ -12,6 +12,7 @@
 > - [Evidencias de avance semana2](Evidencias_de_avance_semana2)
 ***
 - [Semana 03](Semana3)
+> - [Ejecución de pruebas](Ejecucion_de_pruebas)
 > - [Flujo de trabajo](Flujo_de_trabajo)
 > - [Evidencias de avance semana3](Evidencias_de_avance_semana3)
 ***
