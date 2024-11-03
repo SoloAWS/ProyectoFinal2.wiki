@@ -13,8 +13,9 @@ La aplicación móvil se puede descargar desde el ultimo release del repositorio
 - [Front end - Web](https://github.com/SoloAWS/frontend-angular-app/graphs/contributors)
 - [Front end - Móvil](https://github.com/SoloAWS/frontend-android-app/graphs/contributors)
 
-### Flujo de trabajo (Integracion continua y Despliegue continuo)
-[Descripción de flujo de trabajo](https://github.com/SoloAWS/ProyectoFinal2/wiki/Flujo_de_trabajo)
+### Flujo de trabajo
+- [Descripción de flujo de trabajo](https://github.com/SoloAWS/ProyectoFinal2/wiki/Flujo_de_trabajo)
+- [Integracion continua y Despliegue continuo](https://github.com/SoloAWS/ProyectoFinal2/wiki/Flujo_de_trabajo#proceso-de-integraci%C3%B3n-y-despliegue)
 
 ### Ejecución de pruebas
 [Ejecución de pruebas](https://github.com/SoloAWS/ProyectoFinal2/wiki/Ejecucion_de_pruebas_Sprint_2)
