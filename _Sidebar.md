@@ -17,6 +17,7 @@
 > - [Evidencias de avance semana3](Evidencias_de_avance_semana3)
 ***
 - [Semana 04](Semana4)
+> - [Ejecución de pruebas](Ejecucion_de_pruebas_sprint_2)
 > - [Pruebas E2E](Pruebas_E2E)
 ***
 - [Semana 05](Semana5)
