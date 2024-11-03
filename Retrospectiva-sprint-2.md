@@ -1,4 +1,4 @@
-# Retrospectiva del Proyecto de Grado - Sprint 2
+# Retrospectiva - Sprint 2
 
 ## 🟢 **Cosas que salieron bien**
 - **Mejora en la distribución de tareas:** Esta vez, la carga de trabajo se balanceó mejor entre los miembros, y cada integrante tuvo la oportunidad de participar en diferentes áreas, lo que incrementó el conocimiento compartido y agilizó el desarrollo.
