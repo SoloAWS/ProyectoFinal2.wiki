@@ -1,17 +1,20 @@
 # Microservicio de usuarios
-![image](https://github.com/user-attachments/assets/615578ce-b17f-460b-af3e-cdd3d13ae767)
+![image](https://github.com/user-attachments/assets/dcdb7ab3-4fcd-42d8-862f-9e9f592dfe6d)
 
 # Microservicio de gestión de incidentes
-![image](https://github.com/user-attachments/assets/c3ab76a5-7651-416d-a4b3-7b769b9f72ff)
+![image](https://github.com/user-attachments/assets/ee51d094-c3d8-4398-85fe-86eeda217773)
 
 # Microservicio de gestión de usuarios
-![image](https://github.com/user-attachments/assets/ab0df2bb-838a-4096-a4c7-2da9c71e7d15)
+![image](https://github.com/user-attachments/assets/3d851686-ee82-4790-b9c8-25b0dd86287c)
 
 # Microservicio de receptor de comandos de incidentes
-![image](https://github.com/user-attachments/assets/675babd0-153f-405b-95d5-ecc15bc569bd)
+![image](https://github.com/user-attachments/assets/15482983-b0af-4360-a183-e26f24bc1a7d)
 
 # Microservicio de comandos de incidentes
-![image](https://github.com/user-attachments/assets/961599b3-0d38-4d47-9487-95f6d1526924)
+![image](https://github.com/user-attachments/assets/69571beb-f817-42ab-985e-932fcbc27508)
 
 # Microservicio de consulta de incidentes
-![image](https://github.com/user-attachments/assets/90e5991c-e0f6-49a1-a79b-8bfa75df872c)
+![image](https://github.com/user-attachments/assets/e8e8bb63-29a0-405c-bd27-fd862ebe6110)
+
+# Microservicio de gestión de pagos
+![image](https://github.com/user-attachments/assets/2d009bb6-4f9d-4898-b91d-75d2b6a08931)
