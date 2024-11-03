@@ -19,6 +19,9 @@
 - [Semana 04](Semana4)
 > - [Ejecución de pruebas](Ejecucion_de_pruebas_sprint_2)
 > - [Pruebas E2E](Pruebas_E2E)
+> - [Coverage Sprint 2](Coverage-Sprint-2)
+> - [Retrospectiva](Retrospectiva-sprint-2)
+> - [Evidencias de avance semana4](Evidencias_de_avance_semana4)
 ***
 - [Semana 05](Semana5)
 ***
