@@ -32,7 +32,7 @@ La aplicación móvil se puede descargar desde el ultimo release del repositorio
 [Pruebas E2E](https://github.com/SoloAWS/ProyectoFinal2/wiki/Pruebas_E2E)
 
 ### Retrospectiva
-[Retrospectiva](https://github.com/SoloAWS/ProyectoFinal2/wiki/Retrospectiva)
+[Retrospectiva](https://github.com/SoloAWS/ProyectoFinal2/wiki/Retrospectiva-sprint-2)
 
 ## Proyecto Jira y Tablero del proyecto
 [Proyecto en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
