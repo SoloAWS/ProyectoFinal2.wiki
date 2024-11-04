@@ -29,8 +29,6 @@ La aplicación móvil se puede descargar desde el ultimo release del repositorio
 ### Coverage
 [Coverage](https://github.com/SoloAWS/ProyectoFinal2/wiki/Coverage-Sprint-2)
 
-### Pruebas E2E
-[Pruebas E2E](https://github.com/SoloAWS/ProyectoFinal2/wiki/Pruebas_E2E)
 
 ### Retrospectiva
 [Retrospectiva](https://github.com/SoloAWS/ProyectoFinal2/wiki/Retrospectiva-sprint-2)
