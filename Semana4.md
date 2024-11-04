@@ -39,4 +39,4 @@ La aplicación móvil se puede descargar desde el ultimo release del repositorio
 El detalle de las historias de usuario se encuentra en Jira para cada Historia de Usuario
 
 ### Video
-
+https://uniandes.voicethread.com/myvoice/thread/29341429
