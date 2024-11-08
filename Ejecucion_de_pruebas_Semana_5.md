@@ -4,7 +4,8 @@ En el plan de pruebas definimos que durante el tercer sprint nos enfocaríamos e
 
 ![image](https://github.com/user-attachments/assets/5dbaeac1-0f7a-487d-93cb-fb0af354ceab)
 
-Ejecución de pruebas móvil
+## Ejecución de pruebas móvil
+
 ![image](https://github.com/user-attachments/assets/5138ddf1-898d-4146-a403-1086c7020cec)
 
 
