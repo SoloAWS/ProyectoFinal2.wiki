@@ -26,11 +26,11 @@ La aplicación móvil se puede descargar desde el ultimo release del repositorio
 - [Descripción de flujo de trabajo](https://github.com/SoloAWS/ProyectoFinal2/wiki/Flujo_de_trabajo) 
 
 ### Ejecución de pruebas
-[Ejecución de pruebas](https://github.com/SoloAWS/ProyectoFinal2/wiki/Ejecucion_de_pruebas_Sprint_2)
+[Ejecución de pruebas](https://github.com/SoloAWS/ProyectoFinal2/wiki/Ejecucion_de_pruebas_Semana_5)
 > - [Pruebas End to End](https://github.com/SoloAWS/ProyectoFinal2/wiki/Pruebas_E2E)
 
 ### Evidencia progreso semanal
-[Evidencia Semana 4](https://github.com/SoloAWS/ProyectoFinal2/wiki/Evidencias_de_avance_semana4)
+[Evidencia Semana 5](https://github.com/SoloAWS/ProyectoFinal2/wiki/Evidencias_de_avance_semana5)
 
 ## Proyecto Jira y Tablero del proyecto
 [Proyecto en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
