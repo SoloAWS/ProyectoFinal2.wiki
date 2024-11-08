@@ -24,6 +24,10 @@
 > - [Evidencias de avance semana4](Evidencias_de_avance_semana4)
 ***
 - [Semana 05](Semana5)
+> - [Flujo de trabajo](Flujo_de_trabajo)
+> - [Ejecución de pruebas](Ejecucion_de_pruebas_sprint_2)
+> > - [Pruebas E2E](Pruebas_E2E)
+> - [Evidencias de avance semana4](Evidencias_de_avance_semana4)
 ***
 - [Semana 06](Semana6)
 ***
