@@ -1,6 +1,6 @@
 ## Burn down
 
-![image](https://github.com/user-attachments/assets/9c9c2878-f8b2-4e0e-b04e-bbf734981749)
+![image](https://github.com/user-attachments/assets/ae288b01-0691-4e35-9543-9817f29fac5b)
 
 [Link Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/reports/burndown-chart)
 
