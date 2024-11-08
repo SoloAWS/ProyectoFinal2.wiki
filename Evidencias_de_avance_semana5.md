@@ -11,5 +11,6 @@
 Las historias de usuario escogidas para esta semana están enfocadas especialmente en la parte móvil. A pesar de haber acabado estas historias a satisfacción, el valor ganado de la semana no es el esperado.
 
 Adicionalmente, se están trabajando en otras historias de usuario, pero debido a la capacidad del equipo no fue posible completarlas. Para la próxima semana se priorizarán las historias con mayor valor con el fin de cumplir con el valor de negocio esperado.
+
 ![image](https://github.com/user-attachments/assets/aabdb75c-327b-4ab6-911e-4bd789051774)
 
