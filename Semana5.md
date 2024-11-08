@@ -6,7 +6,9 @@ La aplicación móvil se puede descargar desde el ultimo release del repositorio
 - [Integracion continua y Despliegue continuo](https://github.com/SoloAWS/ProyectoFinal2/wiki/Flujo_de_trabajo#proceso-de-integraci%C3%B3n-y-despliegue)
 
 ### Sprint Backlog y asignación por integrante
-![image](https://github.com/user-attachments/assets/426d6512-08ed-47be-8a17-c3daade3b4c7)
+
+![image](https://github.com/user-attachments/assets/3ce7ca5d-20fa-416e-a131-febb81b5bf47)
+
 
 
 ### Commits por repositorio
