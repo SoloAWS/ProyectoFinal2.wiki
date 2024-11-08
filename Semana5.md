@@ -23,7 +23,7 @@ La aplicación móvil se puede descargar desde el ultimo release del repositorio
 - [Front end - Móvil](https://github.com/SoloAWS/frontend-android-app/graphs/contributors)
 
 ### Flujo de trabajo y estrategia de versionamiento
-- [Descripción de flujo de trabajo](https://github.com/SoloAWS/ProyectoFinal2/wiki/Flujo_de_trabajo) 
+- Se mantiene como se ha venido trabajando: [Descripción de flujo de trabajo](https://github.com/SoloAWS/ProyectoFinal2/wiki/Flujo_de_trabajo) 
 
 ### Ejecución de pruebas
 [Ejecución de pruebas](https://github.com/SoloAWS/ProyectoFinal2/wiki/Ejecucion_de_pruebas_Semana_5)
