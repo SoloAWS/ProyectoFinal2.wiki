@@ -27,9 +27,13 @@
 > - [Flujo de trabajo](Flujo_de_trabajo)
 > - [Ejecución de pruebas](https://github.com/SoloAWS/ProyectoFinal2/wiki/Ejecucion_de_pruebas_Semana_5)
 > > - [Pruebas E2E](Pruebas_E2E)
-> - [Evidencias de avance semana4](Evidencias_de_avance_semana4)
+> - [Evidencias de avance semana4](Evidencias_de_avance_semana5)
 ***
 - [Semana 06](Semana6)
+> - [Flujo de trabajo](Flujo_de_trabajo)
+> - [Ejecución de pruebas](https://github.com/SoloAWS/ProyectoFinal2/wiki/Ejecucion_de_pruebas_Semana_6)
+> > - [Pruebas E2E](Pruebas_E2E)
+> - [Evidencias de avance semana4](Evidencias_de_avance_semana6)
 ***
 - [Semana 07](Semana7)
 ***
