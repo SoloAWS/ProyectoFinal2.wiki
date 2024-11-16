@@ -6,7 +6,7 @@
 
 ## Velocidad
 A pesar de haber realizado 3 historias de usuario esta semana, el objetivo de puntos de historia de usuario no se cumplió según lo planeado.
-En particular, esto sucedió porque empezamos a realizar tareas adicionales como la internacionalización y las pruebas e2e.
+En particular, esto sucedió porque escogimos historias de usuario más sencillas, para darle espacio a la internacionalización y las pruebas e2e.
 
 ![image](https://github.com/user-attachments/assets/5fe48777-f872-427b-bf3f-0f209a4b5003)
 
