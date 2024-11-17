@@ -31,8 +31,6 @@ Los resultados de las pruebas de playwright se pueden revisar en los archivos co
 ### Test `invalid payment data`
 ![image](https://github.com/user-attachments/assets/c5169a19-4070-4ed2-ae46-ca59c767228b)
 
-### Test `should show similar incidents when description is provided`
-![image](https://github.com/user-attachments/assets/43751f52-c1cb-458c-8278-fd5c3372efb0)
 
 ### Test `should show AI response when description is provided`
 ![image](https://github.com/user-attachments/assets/24bae3ad-73da-4970-ba38-ce38f3bf3178)
