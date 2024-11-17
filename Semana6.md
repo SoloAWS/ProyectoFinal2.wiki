@@ -1,4 +1,4 @@
-La aplicación móvil se puede descargar desde el ultimo release del repositorio frontend-android-app de la organización SoloAWS de github https://github.com/SoloAWS/frontend-android-app/releases/tag/1.0.2
+La aplicación móvil se puede descargar desde el ultimo release del repositorio frontend-android-app de la organización SoloAWS de github https://github.com/SoloAWS/frontend-android-app/releases/download/1.0.3/app-debug.apk
 
 # DevOps
 
