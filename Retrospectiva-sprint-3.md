@@ -1,9 +1,5 @@
 # Retrospectiva Final del Proyecto
 
-## 🎯 **Imagenes de la retrospectiva**
-
-![Retrospectiva Final]()
-
 ## 🟢 **Cosas que salieron bien**
 1. **Infraestructura como Código con Terraform:**
    - Despliegues rápidos y consistentes
