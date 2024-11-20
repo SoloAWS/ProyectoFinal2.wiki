@@ -1,12 +1,4 @@
-Voy a crear una retrospectiva final que incorpore todo lo mencionado y añada un formato para las lecciones aprendidas.
-
-
-
 # Retrospectiva Final del Proyecto
-
-## 🎯 **Imagenes de la retrospectiva**
-
-![Retrospectiva Final]()
 
 ## 🟢 **Lo que salió bien**
 1. **Infraestructura como Código con Terraform:**
