@@ -99,3 +99,4 @@
 13. "Estimaciones realistas incluyendo investigación"
 14. "Rotación de responsabilidades compartió conocimiento"
 15. "Templates reutilizables aceleraron desarrollo"
+16. "Centralización del state de Terraform permitió que todos pudieran realizar desplegar"
