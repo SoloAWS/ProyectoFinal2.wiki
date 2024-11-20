@@ -36,6 +36,7 @@
 > - [Evidencias de avance semana6](Evidencias_de_avance_semana6)
 ***
 - [Semana 07](Semana7)
+> - [Retrospectiva](Retrospectiva)
 ***
 - [Semana 08](Semana8)
 
