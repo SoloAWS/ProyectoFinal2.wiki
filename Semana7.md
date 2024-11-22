@@ -39,7 +39,10 @@ La aplicación móvil se puede descargar desde el ultimo release del repositorio
 [Proyecto en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
 
 # Documentación del producto final
+
 > [Documentación técnica.pdf](https://github.com/user-attachments/files/17171440/Documentacion.tecnica.pdf)
+
+> [Guía de Usuario para ABCalls.pdf](https://github.com/user-attachments/files/17877546/Guia.de.Usuario.para.ABCalls.pdf)
 
 
 ### Video
