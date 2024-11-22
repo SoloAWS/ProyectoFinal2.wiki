@@ -37,6 +37,7 @@
 ***
 - [Semana 07](Semana7)
 > - [Retrospectiva](Retrospectiva-sprint-3)
+> - [Pruebas Exploratorias](Pruebas-exploratorias)
 ***
 - [Semana 08](Semana8)
 
