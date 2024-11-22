@@ -15,6 +15,7 @@ Los resultados de las pruebas de playwright se pueden revisar en los archivos co
 
 | Nombre del Test | Funcionalidad | Descripción | Resultado Esperado | Resultado |
 |----------------|----------------|-------------|-------------------|------------|
+| `should show similar incidents when description is provided` | - Iniciar Sesión<br>- Registrar incidente<br>- Base de conocimientos | 1. Login como manager<br>2. Navegar a crear incidente<br>3. Ingresar datos válidos de usuario<br>4. Seleccionar Company<br>5. Llenar descripción del incidente<br>6. Click en "BUSCAR PROBLEMAS SIMILARES"<br>7. Verificar sugerencias | - Login exitoso<br>- Redirección a página principal<br>- Creación de incidente parcial exitosa<br>- Sugerencias visibles en textarea<br>- Sugerencias con formato de lista (contienen "- ") | OK |
 | `should show AI response when description is provided` | - Iniciar Sesión<br>- Registrar incidente<br>- Asistencia IA | 1. Login como manager<br>2. Navegar a crear incidente<br>3. Ingresar datos válidos de usuario<br>4. Seleccionar Company<br>5. Llenar descripción del incidente<br>6. Click en "GENERAR POSIBLES RESPUESTAS"<br>7. Verificar respuesta IA | - Login exitoso<br>- Redirección a página principal<br>- Creación de incidente parcial exitosa<br>- Respuesta IA visible en textarea<br>- Textarea con contenido no vacío | OK |
 | `should show warnings when buttons are clicked without description` | - Iniciar Sesión<br>- Registrar incidente<br>- Validación de campos<br>- Base de conocimientos<br>- Asistencia IA | 1. Login como manager<br>2. Navegar a crear incidente<br>3. Ingresar datos válidos de usuario<br>4. Seleccionar Company<br>5. Dejar descripción vacía<br>6. Click en ambos botones de ayuda<br>7. Verificar mensajes de error | - Login exitoso<br>- Redirección a página principal<br>- Mensajes de error visibles:<br>- "La descripción del incidente es requerida"<br>- "Error en el formulario"<br>- Textareas permanecen vacías | OK |
 
@@ -31,6 +32,9 @@ Los resultados de las pruebas de playwright se pueden revisar en los archivos co
 ### Test `invalid payment data`
 ![image](https://github.com/user-attachments/assets/c5169a19-4070-4ed2-ae46-ca59c767228b)
 
+
+### Test `should show similar incidents when description is provided`
+![image](https://github.com/user-attachments/assets/43751f52-c1cb-458c-8278-fd5c3372efb0)
 
 ### Test `should show AI response when description is provided`
 ![image](https://github.com/user-attachments/assets/24bae3ad-73da-4970-ba38-ce38f3bf3178)
