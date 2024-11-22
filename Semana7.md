@@ -38,4 +38,8 @@ La aplicación móvil se puede descargar desde el ultimo release del repositorio
 ## Proyecto Jira y Tablero del proyecto
 [Proyecto en Jira](https://soloaws.atlassian.net/jira/software/c/projects/CALLS/boards/2/backlog?epics=visible)
 
+# Documentación del producto final
+> [Documentación técnica.pdf](https://github.com/user-attachments/files/17171440/Documentacion.tecnica.pdf)
+
+
 ### Video
