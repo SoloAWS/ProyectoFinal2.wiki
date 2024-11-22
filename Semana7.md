@@ -19,7 +19,7 @@ La aplicación móvil se puede descargar desde el ultimo release del repositorio
 - [Integracion continua y Despliegue continuo](https://github.com/SoloAWS/ProyectoFinal2/wiki/Flujo_de_trabajo#proceso-de-integraci%C3%B3n-y-despliegue)
 
 ### Ejecución de pruebas
-[Ejecución de pruebas](https://github.com/SoloAWS/ProyectoFinal2/wiki/Ejecucion_de_pruebas_Sprint_3)
+[Ejecución de pruebas](https://github.com/SoloAWS/ProyectoFinal2/wiki/Ejecucion_de_pruebas_Semana_7)
 > - [Pruebas End to End](https://github.com/SoloAWS/ProyectoFinal2/wiki/Pruebas_E2E)
 > - [Pruebas Exploratorias](https://github.com/SoloAWS/ProyectoFinal2/wiki/Pruebas-exploratorias)
 
