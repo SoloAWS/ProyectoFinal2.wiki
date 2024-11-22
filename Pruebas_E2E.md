@@ -11,7 +11,7 @@ Los resultados de las pruebas de playwright se pueden revisar en los archivos co
 | `invalid payment data` | - Registro de cliente<br>- Gestionar plan de servicio | 1. Completar registro exitoso<br>2. Seleccionar plan<br>3. Llenar datos de pago inválidos:<br>- Número de tarjeta incompleto<br>- Fecha expiración inválida<br>- CVV incompleto<br>- Nombre titular inválido<br>4. Intentar confirmar pago | - Mensajes de error visibles:<br>- "Tarjeta debe tener 16 dígitos"<br>- "Formato fecha MM/AA inválido"<br>- "CVV debe tener 3 dígitos"<br>- "Número de tarjeta inválido" | OK|
 
 
-# Semana 6
+# Semana 6 y 7
 
 | Nombre del Test | Funcionalidad | Descripción | Resultado Esperado | Resultado |
 |----------------|----------------|-------------|-------------------|------------|
