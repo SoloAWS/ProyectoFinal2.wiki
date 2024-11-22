@@ -36,6 +36,7 @@
 > - [Evidencias de avance semana6](Evidencias_de_avance_semana6)
 ***
 - [Semana 07](Semana7)
+> - [Flujo de trabajo](Flujo_de_trabajo)
 > - [Ejecución de pruebas](https://github.com/SoloAWS/ProyectoFinal2/wiki/Ejecucion_de_pruebas_Semana_7)
 > > - [Pruebas E2E](Pruebas_E2E)
 > > - [Pruebas Exploratorias](Pruebas-exploratorias)
