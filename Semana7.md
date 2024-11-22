@@ -9,7 +9,9 @@ La aplicación móvil se puede descargar desde el ultimo release del repositorio
 - [Microservicio de comandos de incidentes](https://github.com/SoloAWS/incident-command-service/graphs/contributors)
 - [Microservicio de consulta de incidentes](https://github.com/SoloAWS/incident-query-service/graphs/contributors)
 - [Microservicio de generación de reportes](https://github.com/SoloAWS/report-generation-service/graphs/contributors)
-- [Microservicio de gestión de facturación](https://github.com/SoloAWS/billing-manager-service/graphs/contributors)
+- [Microservicio de generación AI](https://github.com/SoloAWS/generative-ai-service/graphs/contributors)
+- [Microservicio de autorización](https://github.com/SoloAWS/authorization-service/graphs/contributors)
+
 
 - [Front end - Web](https://github.com/SoloAWS/frontend-angular-app/graphs/contributors)
 - [Front end - Móvil](https://github.com/SoloAWS/frontend-android-app/graphs/contributors)
