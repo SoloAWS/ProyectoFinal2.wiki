@@ -9,3 +9,5 @@ En el siguiente link se presenta el reporte del Coverage en el que se puede obse
 Pruebas de API y servicios realizadas en Postman:
 
 ![image](https://github.com/user-attachments/assets/3073ecb2-66c2-42eb-b27e-a385482bbe22)
+
+Pruebas de accesibilidad: [pruebas accesibilidad](https://github.com/SoloAWS/ProyectoFinal2/wiki/Pruebas-accesibilidad)
