@@ -6,8 +6,8 @@ En el plan de pruebas definimos que durante el segundo sprint nos enfocaríamos 
 
 En el siguiente link se presenta el reporte del Coverage en el que se puede observar que se siguió la estrategia: [Coverage](https://github.com/SoloAWS/ProyectoFinal2/wiki/Coverage-Sprint-2)
 
+Pruebas de accesibilidad: [pruebas accesibilidad](https://github.com/SoloAWS/ProyectoFinal2/wiki/Pruebas-accesibilidad)
+
 Pruebas de API y servicios realizadas en Postman:
 
 ![image](https://github.com/user-attachments/assets/3073ecb2-66c2-42eb-b27e-a385482bbe22)
-
-Pruebas de accesibilidad: [pruebas accesibilidad](https://github.com/SoloAWS/ProyectoFinal2/wiki/Pruebas-accesibilidad)
