@@ -24,6 +24,7 @@ La aplicación móvil se puede descargar desde el ultimo release del repositorio
 [Ejecución de pruebas](https://github.com/SoloAWS/ProyectoFinal2/wiki/Ejecucion_de_pruebas_Semana_7)
 > - [Pruebas End to End](https://github.com/SoloAWS/ProyectoFinal2/wiki/Pruebas_E2E)
 > - [Pruebas Exploratorias](https://github.com/SoloAWS/ProyectoFinal2/wiki/Pruebas-exploratorias)
+> - [Pruebas Accesibilidad](https://github.com/SoloAWS/ProyectoFinal2/wiki/Pruebas-accesibilidad)
 
 # Cierre Sprint
 ### Evidencia progreso semanal
