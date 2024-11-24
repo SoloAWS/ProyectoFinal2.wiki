@@ -40,6 +40,7 @@
 > - [Ejecución de pruebas](https://github.com/SoloAWS/ProyectoFinal2/wiki/Ejecucion_de_pruebas_Semana_7)
 > > - [Pruebas E2E](Pruebas_E2E)
 > > - [Pruebas Exploratorias](Pruebas-exploratorias)
+> > - [Pruebas Accesibilidad](https://github.com/SoloAWS/ProyectoFinal2/wiki/Pruebas-accesibilidad)
 > - [Coverage Sprint 3](Coverage-Sprint-3)
 > - [Retrospectiva](Retrospectiva-sprint-3)
 > - [Evidencias de avance semana7](Evidencias_de_avance_semana7)
