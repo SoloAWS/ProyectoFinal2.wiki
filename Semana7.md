@@ -47,3 +47,4 @@ La aplicación móvil se puede descargar desde el ultimo release del repositorio
 
 
 ### Video
+https://uniandes.voicethread.com/myvoice/thread/29440055
